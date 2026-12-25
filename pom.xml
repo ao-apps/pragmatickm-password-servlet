@@ -109,6 +109,19 @@ along with pragmatickm-password-servlet.  If not, see <https://www.gnu.org/licen
         <checksumPolicy>fail</checksumPolicy>
       </snapshots>
     </repository>
+    <!-- For com.aoindustries:aoserv-client -->
+    <!-- TODO: Extract password functionality into ao-password and remove the AORepo dependency before the next Maven Central release. -->
+    <repository>
+      <id>aorepo-repository</id>
+      <url>https://aorepo.org/maven2/</url>
+      <releases>
+        <updatePolicy>never</updatePolicy>
+        <checksumPolicy>fail</checksumPolicy>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
   </repositories>
 
   <build>
