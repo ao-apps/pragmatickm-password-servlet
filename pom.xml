@@ -113,6 +113,7 @@ along with pragmatickm-password-servlet.  If not, see <https://www.gnu.org/licen
     <!-- TODO: Extract password functionality into ao-password and remove the AORepo dependency before the next Maven Central release. -->
     <repository>
       <id>aorepo-repository</id>
+      <name>AORepo Repository</name>
       <url>https://aorepo.org/maven2/</url>
       <releases>
         <updatePolicy>never</updatePolicy>
